@@ -1,16 +1,20 @@
-## Hi there 👋
+# Welcome to my corner of GitHub :D
 
-<!--
-**Nidhi-24-K/Nidhi-24-K** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Nidhi, currently a CSE AIML student exploring the intersection of **data, AI, healthcare and biology**. I've always loved Biology since high school and using technology to understand the nature of life feels fascinating.
 
-Here are some ideas to get you started:
+You'll get to find - 📊Data and healthcare projects, 🧬Bioinformatics & biological visualisations and 🤖Machine learning projects  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My current tech stack is primarily focused on `Python` · `SQL` · `PostgreSQL` · `Docker` · `Git` · `GitHub`· `Codex`
+
+## A little more about me
+
+- 🎶 Folk genre of music is part of my development environment  
+- ☕ I love filter coffee
+- 📚 An avid reader
+- ✒️ I write on substack too [Substack](https://substack.com/@nidhi2404)
+
+## Let's connect
+
+Open to internships, collaborations, interesting ideas, and conversations around data, AI, healthcare, and technology.
+
+[LinkedIn](www.linkedin.com/in/nidhikalburgi) · [Email](mailto:nidhikalburgi23@gmail.com)
