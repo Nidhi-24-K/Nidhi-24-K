@@ -4,7 +4,7 @@ I'm Nidhi, currently a CSE AIML student exploring the intersection of **data, AI
 
 You'll get to find - 📊Data and healthcare projects, 🧬Bioinformatics & biological visualisations and 🤖Machine learning projects  
 
-My current tech stack is primarily focused on `Python` · `SQL` · `PostgreSQL` · `Docker` · `Git` · `GitHub`· `Codex`
+My current tech stack is primarily focused on `Python` · `SQL` · `PostgreSQL` · `Docker` · `Javascript`· `Typescript`. I occassionally use AI tools to speed up my development process from ideation through brainstorming to code reviews too. 
 
 ## A little more about me
 
