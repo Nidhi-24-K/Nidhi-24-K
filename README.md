@@ -11,7 +11,7 @@ My current tech stack is primarily focused on `Python` · `SQL` · `PostgreSQL` 
 - 🎶 Folk genre of music is part of my development environment  
 - ☕ I love filter coffee
 - 📚 An avid reader
-- ✒️ I write on substack too [Substack](https://substack.com/@nidhi2404)
+- ✒️ I write on [Substack](https://substack.com/@nidhi2404) too 
 
 ## Let's connect
 
