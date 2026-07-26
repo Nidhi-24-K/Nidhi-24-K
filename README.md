@@ -17,4 +17,4 @@ My current tech stack is primarily focused on `Python` · `SQL` · `PostgreSQL` 
 
 Open to internships, collaborations, interesting ideas, and conversations around data, AI, healthcare, and technology.
 
-[LinkedIn](www.linkedin.com/in/nidhikalburgi) · [Email](mailto:nidhikalburgi23@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/nidhikalburgi/) · [Email](mailto:nidhikalburgi23@gmail.com)
